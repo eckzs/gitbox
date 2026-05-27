@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x *)",
+      "Bash(bash setup.sh)",
+      "Bash(python gitbox.py list)",
+      "Bash(python gitbox.py run 00)",
+      "Bash(python *)"
+    ]
+  }
+}

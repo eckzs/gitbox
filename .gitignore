@@ -1,0 +1,14 @@
+# Generated practice repos — never commit these
+**/arena/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS artifacts
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
